@@ -14,7 +14,7 @@ I build forecasting and analytics tools in Python, and turn them into dashboards
 ## Applied AI and full-stack engineering
 
 - **[SmartAttend](https://github.com/ommahir7447/Team-Vision)** — Led full-stack development on a four-person capstone team. Built a Flask/MySQL backend and React portals for four user roles. Added role-based access, attendance review workflows, and 153 Pytest API tests.
-- **[WanderAgent AI](https://wanderagent-web.vercel.app/)** · Live demo — Built a travel planning agent that uses live routing, weather, and other travel data to create budget-aware itineraries for India. Python tools calculate costs, and the agent revises plans that exceed the budget. Built with Gemini, Flask, and React.
+- **WanderAgent AI** · [Source code](https://github.com/ommahir7447/AI-Travel-Planner_AgenticAI-main) · [Live demo](https://wanderagent-web.vercel.app/) — Built a travel planning agent that uses live routing, weather, and other travel data to create budget-aware itineraries for India. Python tools calculate costs, and the agent revises plans that exceed the budget. Built with Gemini, Flask, and React.
 
 ## Technical skills
 
