@@ -1,25 +1,23 @@
 # Hi, I'm Om Ahir
 
-**Aspiring data scientist · Python, applied ML, and full-stack development**
+**Final-year Computer Science & Engineering undergraduate at Karnavati University · Data science and applied AI**
 
-I work on data analysis, forecasting, and web apps. My projects range from shipping route analysis to interactive tools that explain model predictions.
+I build forecasting and analytics tools in Python, and turn them into dashboards and web apps. I was a Data Science Intern at **Unified Mentor Pvt. Ltd.** from April to July 2026.
+
+[Portfolio](https://om-ahir-portfolio.lovable.app/) · [LinkedIn](https://www.linkedin.com/in/omahir747/) · [Kaggle](https://www.kaggle.com/dfty576)
 
 ## Data science and analytics
 
-- [Explainable Heart Risk Prediction](https://github.com/ommahir7447/Heart-Attack-prediction) — Educational ML demo that uses XGBoost to classify records from the UCI Heart Disease dataset and SHAP waterfall plots to explain individual predictions in Streamlit.
-- [Care Load and Placement Demand Forecasting](https://github.com/ommahir7447/Project_1-Predictive-Forecasting-of-Care-Load-and-Placement-Demand) — Forecasting project focused on care load and placement demand.
-- [Shipping Route Efficiency Analysis](https://github.com/ommahir7447/Project-2_-Factory-to-Customer-Shipping-Route-Efficiency-Analysis-for-Nassau-Candy-Distributor-) — Analysis of factory-to-customer shipping routes for a candy distributor.
+- **[Care Load and Placement Demand Forecasting](https://github.com/ommahir7447/Project_1-Predictive-Forecasting-of-Care-Load-and-Placement-Demand)** — Benchmarked seven models on 1,061 days of U.S. HHS shelter data using 60-fold walk-forward validation. A naïve baseline had the lowest forecast error (0.30% MAPE), so I also evaluated early warnings for capacity breaches. Built a Streamlit app and a Tableau dashboard.
+- **[Shipping Route Efficiency Analysis](https://github.com/ommahir7447/Project-2_-Factory-to-Customer-Shipping-Route-Efficiency-Analysis-for-Nassau-Candy-Distributor-)** — Flagged invalid ship dates across 10,194 orders before using lead times to compare routes. Built a route efficiency score and presented findings in Power BI and Streamlit.
 
-## Full-stack projects
+## Applied AI and full-stack engineering
 
-### [SmartAttend](https://github.com/ommahir7447/Team-Vision)
-Team capstone for classroom attendance and academic monitoring. The project brings together face recognition, student and faculty portals, and attendance analytics.  
-**Stack:** React, Flask, SQLAlchemy, Chart.js, OpenCV
+- **[SmartAttend](https://github.com/ommahir7447/Team-Vision)** — Led full-stack development on a four-person capstone team. Built a Flask/MySQL backend and React portals for four user roles. Added role-based access, attendance review workflows, and 153 Pytest API tests.
+- **[WanderAgent AI](https://wanderagent-web.vercel.app/)** · Live demo — Built a travel planning agent that uses live routing, weather, and other travel data to create budget-aware itineraries for India. Python tools calculate costs, and the agent revises plans that exceed the budget. Built with Gemini, Flask, and React.
 
-### [Student Course Registration](https://github.com/ommahir7447/FullStack-CaseStudy)
-A full-stack app where students can browse courses, enroll or drop a class, and see seat availability update live.  
-**Stack:** JavaScript, Node.js, Express, MongoDB, Socket.IO
+## Technical skills
 
-### [E-commerce API and Storefront](https://github.com/ommahir7447/FullStack_Practical)
-A coursework project that pairs a React storefront with a REST API, JWT authentication, product image uploads, a mock checkout, and a Postman collection.  
-**Stack:** React, Node.js, Express, MongoDB, Postman
+- **Data and ML** · Python, SQL, pandas, scikit-learn, statsmodels, time-series forecasting
+- **Dashboards** · Streamlit, Tableau, Power BI
+- **Engineering** · JavaScript, Flask, React, MySQL, SQLAlchemy, Alembic, Pytest
